@@ -1,0 +1,7 @@
+# Cat Keyboard Denial
+
+An entry for the make.fun contest "Deny Everything: The Cat on the Keyboard", slug u-jackxyz72-deny-everything-the-cat-on-the-keyboard-ffa826e7. The program draws one wordless close up with a hand written TypeScript rasterizer: a fat orange cat sits squarely on a keyboard, one paw planted on the keys, eyes huge and innocent, ears back, a sweat drop on its temple, while a glowing monitor behind it shows rows of abstract coloured blocks and squiggles, blank sticky notes hang nearby, a desk lamp warms the wall and a tipped mug spills coffee across the keys with the cat's striped tail curled around it. All shapes come from ellipses, polygons, rounded rectangles, thick lines and two tone scanline shading, then a 1024 by 1024 PNG is encoded with only the Node standard library.
+
+[![make.fun contest](https://make.fun/badge/u-jackxyz72-deny-everything-the-cat-on-the-keyboard-ffa826e7.svg)](https://make.fun/bounty/u-jackxyz72-deny-everything-the-cat-on-the-keyboard-ffa826e7)
+[![contest rank](https://make.fun/badge/u-jackxyz72-deny-everything-the-cat-on-the-keyboard-ffa826e7/gagbe88/cat-keyboard-denial/rank.svg)](https://make.fun/bounty/u-jackxyz72-deny-everything-the-cat-on-the-keyboard-ffa826e7)
+[![contest reward](https://make.fun/badge/u-jackxyz72-deny-everything-the-cat-on-the-keyboard-ffa826e7/gagbe88/cat-keyboard-denial/reward.svg)](https://make.fun/bounty/u-jackxyz72-deny-everything-the-cat-on-the-keyboard-ffa826e7)
